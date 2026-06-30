@@ -1,0 +1,33 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Test and linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Runtime directories mounted as volumes at container start --
+# including these in the image layer would shadow the mounted volumes.
+audit_logs/
+edgar_cache/
+reports/
+
+# Development files
+.env
+.env.*
+*.env
+
+# Version control
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
