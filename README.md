@@ -215,45 +215,6 @@ One useful regression test is
 where residual income could be compared as total equity value while DCF and
 comps were per-share values.
 
-## Interview Walkthrough
-
-1. Start with `streamlit_app.py` and show the browser dashboard.
-2. Run `demo.py` if you want a fast terminal view of the same pipeline.
-3. Open `core/valuation.py` and explain how FCFF, WACC, DCF, comps, residual
-   income, scenarios, and margin of safety are calculated.
-4. Open `core/fixed_income.py` and explain the Nelson-Siegel factors plus the
-   Kalman filter state update.
-5. Open `agents/orchestrator.py` and show how a BUY can be downgraded to HOLD
-   by the fixed-income risk overlay.
-6. Open `agents/narrative_guardrails.py` and show how invented numbers are
-   flagged before narration is trusted.
-7. Open `core/calibration.py` and explain how confidence is checked against
-   realized outcomes.
-8. Open `backtest/walk_forward.py` and show why `test_start == train_end`
-   prevents look-ahead bias.
-9. Open `core/rag.py` and walk through chunking and BM25 scoring by hand on a
-   small example -- this is the part of the project most likely to get
-   "how does this actually work" follow-up questions, and it's short enough
-   to trace end to end on a whiteboard.
-10. Open `core/portfolio.py` and explain why Ledoit-Wolf shrinkage and de
-    Prado's distance metric are used instead of the naive versions -- both
-    are common quant interview questions with the answer already written
-    into the docstrings.
-
-## Suggested CV Bullet
-
-Built an institutional investment research platform in Python combining a
-CFA-style equity valuation engine (FCFF/FCFE/WACC/DCF/comps/residual income),
-a from-scratch BM25 retrieval layer over SEC 10-K/10-Q filings with
-valuation-assumption evidence linking, Hierarchical Risk Parity portfolio
-construction (Ledoit-Wolf shrinkage, de Prado clustering, risk-contribution
-analysis, backtest vs. equal-weight), a Kalman-filtered Nelson-Siegel
-fixed-income risk overlay, structured GenAI research narration with
-deterministic number- and citation-faithfulness checks and persistent JSONL
-audit logging, yfinance/FRED/SEC EDGAR real-data adapters, calibration metrics
-(Brier score and Expected Calibration Error), a three-tab Streamlit interview
-dashboard, and walk-forward backtesting with institutional performance
-statistics.
 
 ## Methodology References
 
